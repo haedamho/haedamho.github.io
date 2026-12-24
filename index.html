@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>해담호 - 바다 낚시 게임</title>
+<meta name="description" content="배를 타고 나가 물고기를 낚고, 배가 부서지기 전에 돌아오는 바다 낚시 게임. 출시 준비 중이에요.">
+<link rel="canonical" href="https://haedamho.ohsangplay.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="해담호 - 바다 낚시 게임">
+<meta property="og:description" content="더 낚을까, 돌아갈까. 출시 준비 중이에요.">
+<meta property="og:url" content="https://haedamho.ohsangplay.com/">
+<meta property="og:image" content="https://haedamho.ohsangplay.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b3a49">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5ee;color:#10303d;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.65;word-break:keep-all}
+img{display:block;max-width:100%}
+.hero{position:relative;height:min(100svh,900px);min-height:560px;overflow:hidden;background:#0b3a49;color:#fff}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,32,42,.82),rgba(6,32,42,.34) 44%,rgba(6,32,42,0) 66%)}
+.copy{position:absolute;z-index:1;left:max(24px,calc(50% - 540px));bottom:14%;max-width:430px}
+h1{margin:0;font-size:clamp(56px,9vw,104px);line-height:1.1;font-weight:800}
+.copy p{margin:14px 0 0;font-size:20px}
+.soon{display:inline-block;margin-top:24px;padding:12px 20px;border-radius:12px;background:#ffc83d;color:#2b2000;font-weight:700;font-size:17px}
+main{max-width:1128px;margin:0 auto;padding:72px 24px 40px}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.row img{width:100%;aspect-ratio:390/600;object-fit:cover;object-position:50% 12%;border-radius:18px}
+h2{margin:18px 0 4px;font-size:22px;line-height:1.4}
+.row p{margin:0;font-size:16px}
+footer{max-width:1128px;margin:0 auto;padding:24px 24px 48px;font-size:14px}
+footer a{color:inherit}
+@media (max-width:720px){
+.hero::after{background:linear-gradient(180deg,rgba(6,32,42,.62),rgba(6,32,42,0) 34%,rgba(6,32,42,0) 58%,rgba(6,32,42,.72))}
+.hero picture img{object-position:50% 40%}
+.copy{inset:0;left:24px;right:24px;max-width:none}
+h1{margin-top:36px}.copy p{margin-top:6px;font-size:18px}
+.soon{position:absolute;left:0;bottom:32px;margin:0}
+main{padding-top:44px}.row{grid-template-columns:1fr;gap:40px}.row img{aspect-ratio:390/440}}
+</style>
+</head>
+<body>
+<header class="hero">
+<picture><source media="(max-width:720px)" srcset="img/hero-tall.webp"><img src="img/hero.webp" alt="바다 위에서 낚시 포인트로 가는 배 해담호"></picture>
+<div class="copy"><h1>해담호</h1><p>더 낚을까, 돌아갈까.<br>배가 부서지기 전에 돌아와야 내 물고기가 돼요.</p><div class="soon">출시 준비 중이에요</div></div>
+</header>
+<main>
+<div class="row">
+<section><img src="img/cast.webp" alt="빛나는 낚시 포인트에 찌를 던지는 화면" loading="lazy"><h2>배를 몰고 찾아가는 낚시</h2><p>빛나는 포인트를 찾아 찌를 던지고, 돌풍과 암초를 피해 마을로 돌아와요.</p></section>
+<section><img src="img/smith.webp" alt="대장간에서 낚싯대를 강화하는 화면" loading="lazy"><h2>점점 좋아지는 배와 낚싯대</h2><p>잡은 물고기를 팔아 강화하고, 더 먼 낚시터로 나가요.</p></section>
+<section><img src="img/tank.webp" alt="잡은 물고기가 헤엄치는 수족관 화면" loading="lazy"><h2>내가 잡은 물고기의 수족관</h2><p>마음에 드는 물고기는 팔지 않고 수족관에 넣어 두고 볼 수 있어요.</p></section>
+</div>
+</main>
+<footer>개발 중인 화면이라 실제 게임과 다를 수 있어요. · <a href="https://ohsangplay.com">오상플레이</a></footer>
+</body>
+</html>
